@@ -1,0 +1,16 @@
+{
+  "name": "rag-whatsapp-starter",
+  "version": "1.0.0",
+  "description": "Pipeline RAG minimo para atendimento no WhatsApp: ingestao, chunking, embeddings, retrieval e geracao com grounding e guardrails contra alucinacao.",
+  "type": "module",
+  "license": "MIT",
+  "author": "João Victor Souza",
+  "scripts": {
+    "ingest": "node src/ingest.js",
+    "ask": "node src/ask.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.40.0",
+    "dotenv": "^16.4.5"
+  }
+}
